@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Habbit tracker</title>
+  </head>
+  <body>
+   <main>
+     <div class="camera-bar">
+      <div class="camera"></div>
+      <div class="speaker"></div>
+    </div>
+   
+    <header class="phone-bar"> <!-- Phone Bar -->
+   <span class="time dark" aria-label="current time"><strong>
+  12<span class="colon">:</span>34&nbsp;PM
+</span></strong>
+<div class="header-left">
+<span><i class="fa-solid fa-signal signal"></i></span>
+  <span><i class="fa-solid fa-wifi wifi"></i></span>
+  <span><i class="fa-solid fa-battery-three-quarters battery"></i>
+  </div>
+  </header>
+
+   <section class="app-header">
+    <span class="date-text">TODAY</span>
+    <h1 class="app-title">Habbitica🚀</h1> 
+    <div class="add-div">
+      <input type="text" class="add-task" placeholder="Input a task...">
+    <button class="add-button">╋</button>
+    </div>
+   </section>     
+   <div class="line"></div>
+
+   <section class="task-list">
+  <div class="task">
+  <button class="icon-btn"><i class="fa-brands fa-web-awesome"></i></button>
+  <div class="name-progress">
+    <span class="task-name">Run</span>
+    <span class="task-progress">0 / 5 km</span>
+  </div>
+  <button class="task-button">✔ +1</button>
+</div>
+<div class="task-gray-bar"></div>
+ </section>
+
+     <div class="popup hidden">
+  <div class="popup-content">
+    <h2>Select an Icon</h2>
+    <div class="icon-grid">
+      <button class="icon icon-1" data-color="rgb(40, 211, 40)"><i class="fa-solid fa-dumbbell"></i></button>
+      <button class="icon icon-2" data-color="rgb(69, 184, 212)"><i class="fa-solid fa-person-running"></i></button>
+      <button class="icon icon-3" data-color="purple"><i class="fa-solid fa-book"></i></button>
+      <button class="icon icon-4" data-color="orange"><i class="fa-solid fa-apple-whole"></i></button>
+      <button class="icon icon-5" data-color="rgb(71, 39, 2)"><i class="fa-solid fa-mug-hot"></i></button>
+      <button class="icon icon-6" data-color="rgb(87, 132, 230)"><i class="fa-solid fa-bed"></i></button>
+      <button class="icon icon-7" data-color="turquoise"><i class="fa-solid fa-mountain"></i></button>
+      <button class="icon icon-8" data-color="rgb(173, 45, 88)"><i class="fa-solid fa-music"></i></button>
+    </div>
+    <br>
+    <button class="close-btn">Close</button>
+  </div>
+</div>
+
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
